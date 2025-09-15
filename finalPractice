@@ -1,0 +1,64 @@
+// 1. Values, Data Types, and Operations
+// Pseudocode: Store a goal (number of workouts per week) and track how many are completed.
+// Then check how many are left to reach the goal.
+
+let weeklyGoal = 3; // number value
+let completedWorkouts = 1; // number value
+let remaining = weeklyGoal - completedWorkouts; // subtraction operation
+console.log("Workouts left this week: " + remaining); 
+// Output: "Workouts left this week: 2"
+
+
+// 2. Stringing Characters Together
+// Pseudocode: Display a motivational message with the user’s name and habit they finished.
+
+let userName = "Jordan"; // string value
+let habit = "meditation"; // string value
+console.log('Great job,  {userName} "! You finished your {habit} today.'); 
+// Output: "Great job, Jordan! You finished your meditation today."
+
+// 3. Control Structures and Logic
+// Pseudocode: If the user has met their weekly workout goal, congratulate them.
+
+if (completedWorkouts >= weeklyGoal) {
+  console.log("Congratulations! You reached your weekly goal!");
+} else {
+  console.log("Keep going! You still have " + (weeklyGoal - completedWorkouts) + " to go.");
+}
+// Output: "Keep going! You still have 2 to go."
+
+
+// 4. Building Arrays
+// Pseudocode: Create an array to hold today’s completed habits.
+
+let todaysHabits = ["Workout", "Drink Water", "Read"]; 
+console.log(todaysHabits); 
+// Output: ["Workout", "Drink Water", "Read"]
+
+
+// 5. Using Arrays
+// Pseudocode: Add another habit to the list and remove the last one.
+
+todaysHabits.push("Meditation"); // add to array
+console.log(todaysHabits); 
+// Output: ["Workout", "Drink Water", "Read", "Meditation"]
+
+todaysHabits.pop(); // remove the last element
+console.log(todaysHabits); 
+// Output: ["Workout", "Drink Water", "Read"]
+
+
+// 6. Creating and Using Objects
+// Pseudocode: Represent a single habit with details (name, category, completed).
+
+let habitObj = {
+  name: "Workout",       // string
+  category: "Fitness",   // string
+  completed: false       // boolean
+};
+
+// Update the habit to completed
+habitObj.completed = true;
+
+console.log(habitObj);
+// Output: { name: 'Workout', category: 'Fitness', completed: true }
